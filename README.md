@@ -111,5 +111,5 @@ Top reasons:
 
 **Tanishka Dass** - CSE Student, Dronacharya Group of Institutions (2028)
 
-**LinkedIn** - https://www.linkedin.com/in/tanishka-dass <br>
+**LinkedIn** - https://www.linkedin.com/in/tanishka-dass-625b45328 <br>
 **Github** - https://github.com/tanishka-td
